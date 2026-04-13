@@ -47,6 +47,7 @@
             this.btnListar = new System.Windows.Forms.Button();
             this.gpbConsultaDatos = new System.Windows.Forms.GroupBox();
             this.lbltotalDeuda = new System.Windows.Forms.Label();
+            this.btnListarDeudores = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.gpbConsultaDatos.SuspendLayout();
             this.SuspendLayout();
@@ -199,6 +200,7 @@
             // 
             // gpbConsultaDatos
             // 
+            this.gpbConsultaDatos.Controls.Add(this.btnListarDeudores);
             this.gpbConsultaDatos.Controls.Add(this.lbltotalDeuda);
             this.gpbConsultaDatos.Location = new System.Drawing.Point(12, 196);
             this.gpbConsultaDatos.Name = "gpbConsultaDatos";
@@ -217,11 +219,21 @@
             this.lbltotalDeuda.TabIndex = 14;
             this.lbltotalDeuda.Text = "             ";
             // 
+            // btnListarDeudores
+            // 
+            this.btnListarDeudores.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnListarDeudores.Location = new System.Drawing.Point(220, 305);
+            this.btnListarDeudores.Name = "btnListarDeudores";
+            this.btnListarDeudores.Size = new System.Drawing.Size(153, 28);
+            this.btnListarDeudores.TabIndex = 14;
+            this.btnListarDeudores.Text = "Listar Deudores";
+            this.btnListarDeudores.UseVisualStyleBackColor = true;
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(596, 496);
+            this.ClientSize = new System.Drawing.Size(596, 542);
             this.Controls.Add(this.btnListar);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.dataGridView1);
@@ -238,6 +250,7 @@
             this.Controls.Add(this.gpbConsultaDatos);
             this.Name = "Form1";
             this.Text = "Gestion de Clientes";
+            this.Load += new System.EventHandler(this.Form1_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
             this.gpbConsultaDatos.ResumeLayout(false);
             this.ResumeLayout(false);
@@ -266,6 +279,7 @@
         private System.Windows.Forms.Button btnListar;
         private System.Windows.Forms.GroupBox gpbConsultaDatos;
         private System.Windows.Forms.Label lbltotalDeuda;
+        private System.Windows.Forms.Button btnListarDeudores;
     }
 }
 

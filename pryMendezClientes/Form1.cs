@@ -16,31 +16,19 @@ namespace pryMendezClientes
         {
             InitializeComponent();
         }
-        //declaracion de un Registro
-        private struct Regcli
-        {
-            public Int32 Codigo;
-            public string Usuario;
-            public decimal Deuda;
-            public decimal Limite;
-        }
-        //declaracion del vector
-        private Regcli[] Clientes = new Regcli[10];
-
-        //declaracion del indice
-        private Int32 IND = 0;
+        
         private void btnCargar_Click(object sender, EventArgs e)
         {
            
-            if (IND < Clientes.Length)
+            if (Vector.IND < Vector.Clientes.Length)
             {
 
 
-                Clientes[IND].Codigo = Convert.ToInt32(txtCodigo.Text);
-                Clientes[IND].Usuario = txtUsuario.Text;
-                Clientes[IND].Deuda = Convert.ToDecimal(txtDeuda.Text);
-                Clientes[IND].Limite = Convert.ToDecimal(txtLimiteCredito.Text);
-                IND++;
+                Vector.Clientes[Vector.IND].Codigo = Convert.ToInt32(txtCodigo.Text);
+                Vector.Clientes[Vector.IND].Usuario = txtUsuario.Text;
+                Vector.Clientes[Vector.IND].Deuda = Convert.ToDecimal(txtDeuda.Text);
+                Vector.Clientes[Vector.IND].Limite = Convert.ToDecimal(txtLimiteCredito.Text);
+                Vector.IND++;
                 Listar();
                 MessageBox.Show("Los datos se cargaron correctamente");
                 txtCodigo.Text = "";
@@ -68,10 +56,10 @@ namespace pryMendezClientes
         {
             Decimal Total = 0;
             dataGridView1.Rows.Clear();
-            for (Int32 i = 0; i < IND; i++)
+            for (Int32 i = 0; i < Vector.IND; i++)
             {
-                dataGridView1.Rows.Add(Clientes[i].Codigo, Clientes[i].Usuario, Clientes[i].Limite, Clientes[i].Deuda);
-                Total = Total + Clientes[i].Deuda;
+                dataGridView1.Rows.Add(Vector.Clientes[i].Codigo, Vector.Clientes[i].Usuario, Vector.Clientes[i].Limite, Vector.Clientes[i].Deuda);
+                Total = Total + Vector.Clientes[i].Deuda;
             }
             lblDeuda.Text = Total.ToString();
 
@@ -111,6 +99,11 @@ namespace pryMendezClientes
         private void txtLimiteCredito_TextChanged(object sender, EventArgs e)
         {
             comprobar();
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
         }
     }
     
