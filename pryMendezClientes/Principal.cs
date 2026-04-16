@@ -26,7 +26,7 @@ namespace pryMendezClientes
 
         private void listadoDeClientesOrdenadosPorToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            Form Ordenados = new frmListadoOrdenado();
+            Form Ordenados = new frmOrdenado();
             Ordenados.MdiParent = this;
             Ordenados.Show();
         }

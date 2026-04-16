@@ -58,6 +58,12 @@
     <Compile Include="frmListadoOrdenado.Designer.cs">
       <DependentUpon>frmListadoOrdenado.cs</DependentUpon>
     </Compile>
+    <Compile Include="frmOrdenado.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOrdenado.Designer.cs">
+      <DependentUpon>frmOrdenado.cs</DependentUpon>
+    </Compile>
     <Compile Include="Principal.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -72,6 +78,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="frmListadoOrdenado.resx">
       <DependentUpon>frmListadoOrdenado.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOrdenado.resx">
+      <DependentUpon>frmOrdenado.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Principal.resx">
       <DependentUpon>Principal.cs</DependentUpon>
