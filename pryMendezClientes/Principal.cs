@@ -30,5 +30,10 @@ namespace pryMendezClientes
             Ordenados.MdiParent = this;
             Ordenados.Show();
         }
+
+        private void listadoDeClientesDeudoresToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
